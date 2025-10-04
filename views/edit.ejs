@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Edite Massege</title>
+    <link rel="stylesheet" href="/edit.css" />
+  </head>
+  <body>
+    <div class="chat">
+      <a href="/chats" class="back-btn">← Back</a>
+      <h2>Edit Your Massege ✏️</h2>
+      <form method="post" action="/chat/<%= chats.id %>?_method=PATCH">
+        <h2>You : <%= chats.from %></h2>
+        <textarea name="msg" id="msg" required><%=chats.msg %></textarea>
+        <br />
+        <button>Update</button>
+      </form>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>All Charts</title>
+    <link
+      rel="stylesheet"
+      href="style.css
+    "
+    />
+  </head>
+  <body>
+    <a href="/" class="back-btn">← Back to Home</a>
+    <form method="get" action="/chat/new">
+      <button class="newbtn">New Chats</button>
+    </form>
+    <h2>All Charts OF This App</h2>
+
+    <% for(let chat of chats) { %>
+    <div class="chat">
+      <h3>From : <%= chat.from %></h3>
+      <p class="msg"><%= chat.msg %></p>
+      <h3>Received by : <%= chat.to %></h3>
+      <p class="time"><%= chat.create_at.toString().split(" ")[4] %></p>
+      <p class="time">
+        <%= chat.create_at.toString().split(" ").splice(0,4).join("-") %>
+      </p>
+      <div class="btn">
+        <form method="get" action="/chat/<%= chat.id %>/edit">
+          <button>Update Massege</button>
+        </form>
+        <form method="get" action="/chat/<%= chat.id %>/delete">
+          <button>Delete Massege</button>
+        </form>
+      </div>
+    </div>
+    <hr />
+    <% } %>
+  </body>
+</html>
+<!-- splice method is used tp copy an array splice(frist index , last index-1); split
+metod used to splite or give the index form of ouer array or string join("We
+want to add")metod is used to join to or more string -->

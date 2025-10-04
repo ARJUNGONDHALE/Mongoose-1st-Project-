@@ -1,0 +1,92 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: #f3f4f6;
+}
+h2 {
+  text-align: center;
+  margin-top: 1rem;
+  color: #333;
+}
+.chat {
+  background-color: aliceblue;
+  margin: 1rem auto;
+  padding: 1rem 1rem;
+  border-radius: 0.8rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  max-width: 600px;
+}
+.chat h3 {
+  margin: 0.2rem 0;
+  color: #444;
+}
+.msg {
+  background-color: #38a5e4;
+  color: white;
+  padding: 0.7rem;
+  border-radius: 0.5rem;
+  margin: 0.5rem 0;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+.time {
+  font-size: 0.8rem;
+  color: #888;
+  margin-top: 0.3rem;
+}
+
+.newbtn {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  padding: 0.6rem 1.2rem;
+  border-radius: 0.4rem;
+  font-size: 1rem;
+  background-color: #10b981;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+.newbtn:hover {
+  background-color: #059669;
+  transform: scale(1.05);
+}
+
+.btn {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 1rem;
+}
+button {
+  padding: 0.4rem 0.8rem;
+  border-radius: 0.4rem;
+  border: none;
+  background-color: #38a5e4;
+  color: white;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+button:hover {
+  background-color: #2a84b8;
+  transform: scale(1.05);
+}
+
+.back-btn {
+  display: inline-block;
+  margin: 1rem 0;
+  text-decoration: none;
+  font-size: 0.9rem;
+  color: #38a5e4;
+  background: #e6f4fa;
+  padding: 0.4rem 0.8rem;
+  border-radius: 0.4rem;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.back-btn:hover {
+  background-color: #38a5e4;
+  color: white;
+}
